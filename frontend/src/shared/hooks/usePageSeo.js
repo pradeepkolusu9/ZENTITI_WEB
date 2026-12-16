@@ -2,7 +2,7 @@ import { useMemo } from "react";
 
 const SITE_NAME = "Zentiti Inc";
 const DEFAULT_SITE_URL = "https://www.zentiti.com";
-const DEFAULT_OG_IMAGE = "/og-image.svg";
+const DEFAULT_OG_IMAGE = "/og-image.png";
 
 const getBaseUrl = () => {
   if (typeof window === "undefined") {
@@ -45,10 +45,9 @@ const buildDefaultSchema = (baseUrl) => {
       name: SITE_NAME,
       url: baseUrl,
       email: "info@zentiti.com",
-      logo: `${baseUrl}/og-image.svg`,
+      logo: `${baseUrl}/og-image.png`,
       sameAs: [
-        "https://www.linkedin.com/",
-        "https://twitter.com/",
+        "https://www.linkedin.com/company/zentiti/",
       ],
     },
     {

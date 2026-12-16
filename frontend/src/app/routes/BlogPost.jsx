@@ -142,7 +142,7 @@ const BlogPost = () => {
     title: post ? `${post.title} | Zentiti Inc` : "Insights | Zentiti Inc",
     description: post ? post.excerpt : "Perspectives from the Zentiti team.",
     canonicalPath: post ? `/blog/${post.slug}` : "/blog",
-    ogImage: "/og-image.svg",
+    ogImage: "/og-image.png",
     schema: post
       ? {
           "@context": "https://schema.org",
