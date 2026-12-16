@@ -16,7 +16,7 @@ const Blog = () => {
       "Perspectives on data governance, enterprise integration, agentic AI, and technology staffing from the Zentiti team.",
     keywords: "Zentiti blog, data strategy, agentic AI, MuleSoft, enterprise integration",
     canonicalPath: "/blog",
-    ogImage: "/og-image.svg",
+    ogImage: "/og-image.png",
     schema: {
       "@context": "https://schema.org",
       "@type": "Blog",

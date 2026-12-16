@@ -73,7 +73,7 @@ const Home = () => {
     keywords:
       "data management services, data governance, AI readiness assessment, data products, API integration, MuleSoft, agentic AI, technology staffing",
     canonicalPath: "/",
-    ogImage: "/og-image.svg",
+    ogImage: "/og-image.png",
     schema: {
       "@context": "https://schema.org",
       "@type": "WebPage",

@@ -12,7 +12,7 @@ const Careers = () => {
     keywords:
       "IT careers, data engineering jobs, integration jobs, AI jobs, software engineer jobs, enterprise technology careers",
     canonicalPath: "/careers",
-    ogImage: "/og-image.svg",
+    ogImage: "/og-image.png",
     schema: {
       "@context": "https://schema.org",
       "@type": "WebPage",

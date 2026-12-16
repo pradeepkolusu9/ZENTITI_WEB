@@ -12,7 +12,7 @@ const IndustriesPage = () => {
     keywords:
       "technology solutions by industry, data management by industry, fintech IT solutions, healthcare IT services, retail digital transformation",
     canonicalPath: "/industries",
-    ogImage: "/og-image.svg",
+    ogImage: "/og-image.png",
     schema: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",

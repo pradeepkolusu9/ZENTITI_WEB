@@ -12,7 +12,7 @@ const Contact = () => {
     keywords:
       "contact Zentiti, data management consulting, enterprise integration consulting, AI readiness assessment, agentic AI services contact",
     canonicalPath: "/contact",
-    ogImage: "/og-image.svg",
+    ogImage: "/og-image.png",
     schema: {
       "@context": "https://schema.org",
       "@type": "ContactPage",
